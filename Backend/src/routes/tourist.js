@@ -1,7 +1,7 @@
 const express = require("express");
 const router = express.Router();
 
-const touristData = require("../data/tourist.json");
+const touristData = require("../../data/tourist_attraction.json");
 
 // GET /api/tourist → read-only
 router.get("/", (req, res) => {

@@ -127,11 +127,10 @@ export function Tourist() {
                     <Badge
                       key={filter}
                       onClick={() => toggleFilter(filter)}
-                      className={`cursor-pointer rounded-xl px-3 py-1 ${
-                        activeFilters.includes(filter)
-                          ? "bg-[#c2a35d] text-[#121212]"
-                          : "border border-gray-600 text-gray-300 hover:border-[#c2a35d]"
-                      }`}
+                      className={`cursor-pointer rounded-xl px-3 py-1 ${activeFilters.includes(filter)
+                        ? "bg-[#c2a35d] text-[#121212]"
+                        : "border border-gray-600 text-gray-300 hover:border-[#c2a35d]"
+                        }`}
                     >
                       {filter}
                     </Badge>
@@ -171,12 +170,19 @@ export function Tourist() {
                           </Badge>
                         </div>
 
-                        {attraction.location && (
-                          <div className="flex items-center gap-2 mt-4 text-gray-400 text-sm">
-                            <MapPin className="h-4 w-4 text-[#c2a35d]" />
-                            {attraction.location}
-                          </div>
-                        )}
+                        <a
+                          href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                            attraction.name + " " + (data.location || "")
+                          )}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex items-center gap-2 mt-4 text-gray-400 text-sm hover:text-[#c2a35d] transition-colors w-fit"
+                        >
+                          <MapPin className="h-4 w-4 text-[#c2a35d]" />
+                          <span className="underline decoration-dotted underline-offset-4">
+                            Get Directions
+                          </span>
+                        </a>
                       </motion.div>
                     ))}
                   </div>

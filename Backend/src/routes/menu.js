@@ -1,7 +1,7 @@
 const express = require("express");
 const router = express.Router();
 
-const menuData = require("../data/menu.json");
+const menuData = require("../../data/relish_menu.json");
 
 // GET /api/menu  → read-only
 router.get("/", (req, res) => {

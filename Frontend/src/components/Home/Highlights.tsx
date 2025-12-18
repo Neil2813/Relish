@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
+import { useToast } from "@/hooks/use-toast";
 
 const highlights = [
   {
@@ -16,7 +17,7 @@ const highlights = [
     title: "Bar",
     description:
       "Sip signature cocktails and premium spirits in a warm, ambient setting made for conversations and memories.",
-    link: "/drinks",
+    // Link removed for Bar to trigger toast action
     image:
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
     accent: "#b49552",
@@ -30,18 +31,18 @@ const highlights = [
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
     accent: "#a0865a",
   },
-  {
-    title: "Tourist Attractions",
-    description:
-      "Explore nearby heritage sites and cultural gems, offering history, serenity, and unforgettable experiences.",
-    link: "/tourist",
-    image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
-    accent: "#d4b27a",
-  },
 ];
 
 export function Highlights() {
+  const { toast } = useToast();
+
+  const handleBarClick = () => {
+    toast({
+      title: "Bar Enquiry",
+      description: "Please contact +91 78993 89868 for bar enquiries.",
+    });
+  };
+
   return (
     <section className="relative py-24 bg-[#0b0b0b] overflow-hidden">
       <div className="container mx-auto px-6 lg:px-12">
@@ -57,13 +58,13 @@ export function Highlights() {
             Highlights
           </h2>
           <p className="max-w-3xl mx-auto text-gray-300 text-lg leading-relaxed">
-            Relish the finest at <strong className="text-[#c2a35d]">RELISH</strong>. We offer exquisite dining, an intimate bar, and luxurious rooms. We'll also help you discover cultural adventures, all curated to give you an unforgettable experience.
+            Relish the finest at <strong className="text-[#c2a35d]">RELISH</strong>. We offer exquisite dining, an intimate bar, and luxurious rooms. We&apos;ll also help you discover cultural adventures, all curated to give you an unforgettable experience.
           </p>
         </motion.div>
 
         {/* Highlights Grid */}
         <motion.div
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12"
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
@@ -85,13 +86,24 @@ export function Highlights() {
                 {item.title}
               </h3>
               <p className="text-gray-300 text-base mb-6">{item.description}</p>
-              <Link
-                to={item.link}
-                className="inline-block px-6 py-3 rounded-xl font-semibold text-black"
-                style={{ backgroundColor: item.accent }}
-              >
-                Explore {item.title}
-              </Link>
+
+              {item.link ? (
+                <Link
+                  to={item.link}
+                  className="inline-block px-6 py-3 rounded-xl font-semibold text-black"
+                  style={{ backgroundColor: item.accent }}
+                >
+                  Explore {item.title}
+                </Link>
+              ) : (
+                <button
+                  onClick={handleBarClick}
+                  className="inline-block px-6 py-3 rounded-xl font-semibold text-black cursor-pointer hover:opacity-90 transition-opacity"
+                  style={{ backgroundColor: item.accent }}
+                >
+                  Enquiry
+                </button>
+              )}
             </motion.div>
           ))}
         </motion.div>

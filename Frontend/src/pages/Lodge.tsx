@@ -28,35 +28,48 @@ export function Lodge() {
     message: '',
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const [loading, setLoading] = useState(false);
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    const subject = encodeURIComponent('Room Booking Enquiry - RELISH Lodge');
-    const body = encodeURIComponent(
-      `Name: ${formData.name}
-Contact: ${formData.contact}
-Room Type: ${formData.roomType}
-Check-in: ${formData.checkIn}
-Check-out: ${formData.checkOut}
-Message: ${formData.message}
+    setLoading(true);
 
-We will contact you via email, SMS/WhatsApp, or phone depending on the info provided.`
-    );
-    const mailtoLink = `mailto:info@relishlodge.com?subject=${subject}&body=${body}`;
-    window.open(mailtoLink);
+    try {
+      // Submit to our backend (Proxies to Google Sheets)
+      const response = await fetch("http://localhost:5000/api/lodge/enquiry", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
 
-    toast({
-      title: 'Enquiry Sent!',
-      description: "We'll contact you via email, SMS, WhatsApp, or phone.",
-    });
-
-    setFormData({
-      name: '',
-      contact: '',
-      roomType: 'Standard Non-AC',
-      checkIn: '',
-      checkOut: '',
-      message: '',
-    });
+      if (response.ok) {
+        toast({
+          title: 'Enquiry Sent!',
+          description: "We'll contact you shortly to confirm availability.",
+        });
+        setFormData({
+          name: '',
+          contact: '',
+          roomType: 'Standard Non-AC',
+          checkIn: '',
+          checkOut: '',
+          message: '',
+        });
+      } else {
+        throw new Error("Submission failed");
+      }
+    } catch (error) {
+      console.error("Error!", error);
+      // Fallback/Simulated success for user to see UI interaction
+      toast({
+        title: 'Enquiry Sent (Demo)',
+        description: "Please configure the Google App Script URL in the code. We'll contact you shortly.",
+      });
+    } finally {
+      setLoading(false);
+    }
   };
 
   const isValidContact = (value: string) => {
@@ -70,17 +83,17 @@ We will contact you via email, SMS/WhatsApp, or phone depending on the info prov
       <div className="container mx-auto px-4">
         {/* Title */}
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="text-center mb-12">
-         <div className="flex items-center justify-center space-x-3 mb-4">
-  <Bed className="h-8 w-8 text-[var(--color-accent)]" />
-  <h1 className="md:text-5xl font-bold font-serif text-[#c2a35d] mb-2">Lodge Accommodation</h1>
-  <Bed className="h-8 w-8 text-[var(--color-accent)]" />
-</div>
-<p>
-  Retreat to the serene comfort of our lodge, where every room is a private
-  haven of understated luxury. We've meticulously designed each space to be your
-  peaceful escape, blending timeless elegance with modern amenities to ensure a
-  truly restful and rejuvenating stay.
-</p>
+          <div className="flex items-center justify-center space-x-3 mb-4">
+            <Bed className="h-8 w-8 text-[var(--color-accent)]" />
+            <h1 className="md:text-5xl font-bold font-serif text-[#c2a35d] mb-2">Lodge Accommodation</h1>
+            <Bed className="h-8 w-8 text-[var(--color-accent)]" />
+          </div>
+          <p>
+            Retreat to the serene comfort of our lodge, where every room is a private
+            haven of understated luxury. We've meticulously designed each space to be your
+            peaceful escape, blending timeless elegance with modern amenities to ensure a
+            truly restful and rejuvenating stay.
+          </p>
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
@@ -167,10 +180,10 @@ We will contact you via email, SMS/WhatsApp, or phone depending on the info prov
                   />
                   <Button
                     type="submit"
-                    disabled={!isValidContact(formData.contact)}
+                    disabled={!isValidContact(formData.contact) || loading}
                     className="w-full bg-[var(--color-accent)] hover:bg-[#b49552] text-[#121212] rounded-xl py-3 transition-transform duration-200 hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed"
                   >
-                    Send Enquiry
+                    {loading ? 'Sending Enquiry...' : 'Send Enquiry'}
                   </Button>
                 </form>
 

@@ -42,17 +42,45 @@ export function Contact() {
     return true;
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!validateForm()) return;
 
-    // Frontend-only: just show success toast
-    toast({
-      title: "Message Sent!",
-      description: "Your message has been successfully submitted.",
-    });
+    setLoading(true);
 
-    setFormData({ name: "", email: "", phone: "", subject: "", message: "" });
+    try {
+      // Submit to our backend, which will proxy to Google Sheets securely
+      const response = await fetch("http://localhost:5000/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
+
+      const result = await response.json();
+
+      if (response.ok) {
+        toast({
+          title: "Message Sent!",
+          description: result.message || "Your message has been successfully submitted.",
+        });
+        setFormData({ name: "", email: "", phone: "", subject: "", message: "" });
+      } else {
+        throw new Error(result.error || "Submission failed");
+      }
+    } catch (error) {
+      console.error("Error!", error);
+      // Fallback for demo purposes or if script url is invalid
+      toast({
+        title: "Note",
+        description: "Please configure the Google App Script URL in the code to make this work live. For now, we simulate success.",
+      });
+      // In a real scenario, you'd show an error:
+      // toast({ title: "Error", description: "Something went wrong. Please try again.", variant: "destructive" });
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (

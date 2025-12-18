@@ -49,24 +49,24 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Column B: Quick Links */}
+          {/* Column B: Navigation */}
           <div className="space-y-4">
-            <h4 className="text-lg font-semibold text-[#c2a35d]">Quick Links</h4>
-            <div className="grid grid-cols-2 gap-2">
+            <h4 className="text-lg font-semibold text-[#c2a35d]">Explore</h4>
+            <div className="flex flex-col space-y-3">
               {[
-                { href: "/menu#soups", label: "Soups" },
-                { href: "/menu#starters", label: "Starters" },
-                { href: "/menu#mains", label: "Main Course" },
-                { href: "/menu#tandoori", label: "Tandoori" },
-                { href: "/menu#biryani", label: "Biryani" },
-                { href: "/menu#seafood", label: "Seafood" },
+                { href: "/", label: "Home" },
+                { href: "/menu", label: "Menu" },
+                { href: "/lodge", label: "Lodge Stays" },
+                { href: "/tourist", label: "Tourist Attractions" },
+                { href: "/contact", label: "Contact Us" },
+                { href: "/about", label: "About Relish" },
               ].map((link) => (
                 <motion.a
                   key={link.label}
                   href={link.href}
-                  whileHover={{ scale: 1.05, color: "#c2a35d" }}
-                  transition={{ type: "spring", stiffness: 150 }}
-                  className="text-gray-400 text-sm"
+                  whileHover={{ x: 5, color: "#c2a35d" }}
+                  transition={{ type: "spring", stiffness: 300 }}
+                  className="text-gray-400 text-sm hover:text-[#c2a35d] transition-colors w-fit"
                 >
                   {link.label}
                 </motion.a>

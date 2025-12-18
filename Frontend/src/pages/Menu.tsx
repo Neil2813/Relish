@@ -56,8 +56,9 @@ export function Menu() {
   };
 
   const formatPrice = (price: any) => {
+    if (!price) return 'Varies as per season';
     if (typeof price === 'number') return price.toFixed(0);
-    return price ?? '';
+    return price;
   };
 
   if (loading)
@@ -96,6 +97,23 @@ export function Menu() {
             Indulge in our carefully curated selection of authentic dishes, each one a celebration
             of rich flavors and time-honored traditions.
           </p>
+        </motion.div>
+
+        {/* PDF Download Button */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.5 }}
+          className="flex justify-center mb-8"
+        >
+          <a
+            href="/relish_menu.pdf"
+            download
+            className="inline-flex items-center gap-2 px-6 py-2 rounded-full border border-[#c2a35d] text-[#c2a35d] hover:bg-[#c2a35d] hover:text-[#121212] transition-colors duration-300"
+          >
+            <span>Download Menu PDF</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-download"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" x2="12" y1="15" y2="3" /></svg>
+          </a>
         </motion.div>
 
         {/* Tabs, Search & Filters */}
@@ -140,11 +158,10 @@ export function Menu() {
                     <Badge
                       key={filter}
                       variant={activeFilters.includes(filter) ? 'default' : 'outline'}
-                      className={`cursor-pointer transition-colors ${
-                        activeFilters.includes(filter)
-                          ? 'bg-[#c2a35d] hover:bg-[#b49552] text-[#121212]'
-                          : 'border-gray-600 hover:border-[#c2a35d] hover:text-[#c2a35d]'
-                      }`}
+                      className={`cursor-pointer transition-colors ${activeFilters.includes(filter)
+                        ? 'bg-[#c2a35d] hover:bg-[#b49552] text-[#121212]'
+                        : 'border-gray-600 hover:border-[#c2a35d] hover:text-[#c2a35d]'
+                        }`}
                       onClick={() => toggleFilter(filter)}
                     >
                       {filter}
@@ -161,6 +178,7 @@ export function Menu() {
                   {filteredSections.map((section: any) => (
                     <section
                       key={section.title}
+                      id={section.title.toLowerCase().replace(/\s+/g, '-').replace(/[()]/g, '')}
                       className="rounded-2xl bg-[#1a1a1a] p-6 shadow-md border border-gray-800"
                     >
                       {/* Section Header */}
@@ -175,11 +193,10 @@ export function Menu() {
                         </div>
                         <div>
                           <span
-                            className={`inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold ${
-                              section.veg
-                                ? 'bg-green-900/60 text-green-300 border border-green-600/60'
-                                : 'bg-red-900/60 text-red-300 border border-red-600/60'
-                            }`}
+                            className={`inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold ${section.veg
+                              ? 'bg-green-900/60 text-green-300 border border-green-600/60'
+                              : 'bg-red-900/60 text-red-300 border border-red-600/60'
+                              }`}
                           >
                             {section.veg ? 'Vegetarian' : 'Non-Vegetarian'}
                           </span>
@@ -216,9 +233,20 @@ export function Menu() {
                               )}
                             </div>
                             <div className="whitespace-nowrap text-right">
-                              <p className="text-sm md:text-base font-semibold text-[#c2a35d]">
-                                {menuData.meta?.currency ?? '₹'} {formatPrice(item.price)}
-                              </p>
+                              {item.variants ? (
+                                <div className="flex flex-col items-end">
+                                  {Object.entries(item.variants).map(([vKey, vPrice]: [string, any]) => (
+                                    <p key={vKey} className="text-sm text-[#c2a35d] font-semibold">
+                                      <span className="text-xs text-gray-500 mr-1 uppercase">{vKey}:</span>
+                                      ₹{vPrice}
+                                    </p>
+                                  ))}
+                                </div>
+                              ) : (
+                                <p className="text-sm md:text-base font-semibold text-[#c2a35d]">
+                                  {!item.price ? 'Varies as per season' : `₹${formatPrice(item.price)}`}
+                                </p>
+                              )}
                               {item.portion && (
                                 <p className="text-[10px] text-gray-500 mt-0.5">
                                   {item.portion}
@@ -241,6 +269,13 @@ export function Menu() {
             ))}
           </div>
         </Tabs>
+
+        {/* Drinks Footer Note */}
+        <div className="mt-12 pt-8 border-t border-gray-800 text-center">
+          <p className="text-lg text-[#c2a35d]">
+            For drinks, please contact <a href="tel:+917899389868" className="underline hover:text-[#b49552]">+91 78993 89868</a>
+          </p>
+        </div>
       </div>
     </div>
   );
