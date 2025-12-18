@@ -1,0 +1,167 @@
+{
+  "location": "Kinnigoli, Karnataka, India",
+  "attractions": [
+    {
+      "name": "Kateel Shri Durgaparameshwari Temple",
+      "description": "Island temple on the Nandini River dedicated to Goddess Durga; major pilgrimage centre with regular rituals and festivals.",
+      "category": "Temple",
+      "distance_km": 4.0
+    },
+    {
+      "name": "Immaculate Conception Church, Kinnigoli",
+      "description": "Prominent local Catholic church serving Kinnigoli parish with regular masses and community activities.",
+      "category": "Church",
+      "distance_km": 0.5
+    },
+    {
+      "name": "Kirem Conception Church, Kinnigoli",
+      "description": "Prominent local Catholic church serving Kinnigoli parish with regular masses and community activities.",
+      "category": "Church",
+      "distance_km": 0.5
+    },
+    {
+      "name": "Shree Rama Mandira (Kinnigoli)",
+      "description": "Well-known local Hindu temple in Kinnigoli town frequented by residents for daily worship and festivals.",
+      "category": "Temple",
+      "distance_km": 0.6
+    },
+    {
+      "name": "Koragajja Temple, Kemmade / Kavathar area",
+      "description": "Regional folk-deity temple (Koragajja) known for its rustic rituals and community festivals.",
+      "category": "Temple",
+      "distance_km": 6.0
+    },
+    {
+      "name": "Mulki Beach (Mulki River estuary)",
+      "description": "Calm coastal estuary and beach area popular for walks, fishing activity and quiet seaside views.",
+      "category": "Beach",
+      "distance_km": 8.0
+    },
+    {
+      "name": "Shree Vishnumurthy Temple (Mulki)",
+      "description": "Ancient temple dedicated to Vishnumurthy near Mulki — important local Hindu shrine with traditional architecture.",
+      "category": "Temple",
+      "distance_km": 8.5
+    },
+    {
+      "name": "NITK / Surathkal Beach & Lighthouse",
+      "description": "Coastal stretch near NITK Surathkal with a lighthouse and rocky shoreline — popular for sunsets and coastal walks.",
+      "category": "Beach",
+      "distance_km": 14.0
+    },
+    {
+      "name": "Panambur Beach",
+      "description": "One of Mangaluru's best known beaches with facilities, seasonal events and waterside activities.",
+      "category": "Beach",
+      "distance_km": 18.0
+    },
+    {
+      "name": "Sasihithlu Beach",
+      "description": "Open sandy beach north of Surathkal known for surfing events and wide shoreline.",
+      "category": "Beach",
+      "distance_km": 22.0
+    },
+    {
+      "name": "Pilikula Nisargadhama (Pilikula)",
+      "description": "Large multi-attraction nature & cultural park with zoo, lake, science centre and heritage village (family-friendly).",
+      "category": "Miscellaneous",
+      "distance_km": 24.5
+    },
+    {
+      "name": "Saavira Kambada Basadi (Thousand Pillared Jain Basadi, Moodabidri)",
+      "description": "Historic Jain temple complex famed for hundreds of carved pillars and exquisite stonework in Moodabidri.",
+      "category": "Temple",
+      "distance_km": 19.0
+    },
+    {
+      "name": "Sri Adi Janardhana Temple (Shimanthoor)",
+      "description": "Regional Vishnu shrine near Shimanthoor/Moodabidri area visited by devotees from surrounding villages.",
+      "category": "Temple",
+      "distance_km": 16.5
+    },
+    {
+      "name": "Maravoor Dam / Reservoir",
+      "description": "Local dam and reservoir near Bajpe offering a quiet waterside spot and rural views for short outings.",
+      "category": "Miscellaneous",
+      "distance_km": 13.8
+    },
+    {
+      "name": "St. Joseph Church (Bajpe / Kalavar area)",
+      "description": "Local parish church serving the Bajpe / Kalavar communities with regular services and events.",
+      "category": "Church",
+      "distance_km": 6.5
+    },
+    {
+      "name": "St. Paul's Church, Balkunje",
+      "description": "Community church in the Balkunje area used for local worship and gatherings.",
+      "category": "Church",
+      "distance_km": 7.5
+    },
+    {
+      "name": "Our Lady of Remedies / Infant Jesus Shrines (local chapels around Bajpe/Permude)",
+      "description": "Several small Catholic chapels and shrines scattered through villages near Kinnigoli, used for local devotions and feast-day celebrations.",
+      "category": "Church",
+      "distance_km": 5.5
+    },
+    {
+      "name": "Masjid Ikhlas / Mosque Al-Ikhlas (Punaroor / Kerekadu area)",
+      "description": "Local congregational mosque serving nearby Muslim communities with regular prayers and Friday jumma.",
+      "category": "Mosque",
+      "distance_km": 5.0
+    },
+    {
+      "name": "Muhammadiya Jumma Masjid (Punaroor area)",
+      "description": "Regional jumma mosque used for daily prayers and community functions.",
+      "category": "Mosque",
+      "distance_km": 5.7
+    },
+    {
+      "name": "Khiliriya / Badriya Juma Masjid (Padil / Paduper area)",
+      "description": "Larger local mosque in the broader Mangaluru outskirts serving multiple neighbourhoods.",
+      "category": "Mosque",
+      "distance_km": 16.0
+    },
+    {
+      "name": "MJ Masjid (Pakshikere / Panja area)",
+      "description": "Village mosque used by the local Muslim population; a community religious centre.",
+      "category": "Mosque",
+      "distance_km": 6.0
+    },
+    {
+      "name": "KayakBoy / Kayaking point (Mulki river estuary)",
+      "description": "Small adventure / water-activity spot near Mulki offering kayaking on calmer stretches of the estuary.",
+      "category": "Miscellaneous",
+      "distance_km": 8.5
+    },
+    {
+      "name": "Yekkar Shree Gopala Krishna Mutt (Yekkar area)",
+      "description": "Local Krishna mutt / temple known in the Yekkar / Pakshikere region for daily worship and events.",
+      "category": "Temple",
+      "distance_km": 10.0
+    },
+    {
+      "name": "Shree Nandaneshwara / Local Shiva Shrines (village cluster)",
+      "description": "Cluster of smaller village Shiva shrines and sannidhis in the Kinnigoli—Aikala—Panja belt; locally important for ritual festivals.",
+      "category": "Temple",
+      "distance_km": 3.5
+    },
+    {
+      "name": "Dodda Kopla / Surathkal rocky shoreline viewpoint",
+      "description": "A quieter coastal stretch near Surathkal used for short walks, photography and watching fishing activity.",
+      "category": "Miscellaneous",
+      "distance_km": 13.5
+    },
+    {
+      "name": "Aikala Venkataramana Temple / Aikala vicinity shrines",
+      "description": "Traditional village temple complex near Aikala serving as a cultural and religious hub for nearby villages.",
+      "category": "Temple",
+      "distance_km": 6.0
+    },
+    {
+      "name": "Chitrapura / Kulai Beach (Kulai)",
+      "description": "Less-crowded beach stretch south of Panambur suitable for quiet walks and local fishing views.",
+      "category": "Beach",
+      "distance_km": 20.0
+    }
+  ]
+}

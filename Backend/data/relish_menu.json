@@ -1,0 +1,990 @@
+{
+  "meta": {
+    "restaurantName": "RELISH LODGE FAMILY RESTAURANTS & BAR",
+    "phones": [
+      "+91 78993 89868",
+      "+91 95277 17278"
+    ],
+    "currency": "INR",
+    "disclaimer": "Prices and availability per uploaded PDF menu. Seafood marked seasonal rate.",
+    "lastUpdatedFromPDF": "2025-09-01"
+  },
+  "sections": [
+    {
+      "title": "Soups (Veg)",
+      "veg": true,
+      "items": [
+        {
+          "name": "Tomato Soup",
+          "price": 80
+        },
+        {
+          "name": "Veg Manchow Soup",
+          "price": 80
+        },
+        {
+          "name": "Palak Soup",
+          "price": 80
+        },
+        {
+          "name": "Mushroom Soup",
+          "price": 90
+        },
+        {
+          "name": "Hot & Sour Soup (Veg)",
+          "price": 90
+        },
+        {
+          "name": "Veg Clear Soup",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "title": "Soups (Chicken)",
+      "veg": false,
+      "items": [
+        {
+          "name": "Chicken Manchow Soup",
+          "price": 90
+        },
+        {
+          "name": "Chicken Clear Soup",
+          "price": 90
+        },
+        {
+          "name": "Chicken Hot & Sour Soup",
+          "price": 100
+        }
+      ]
+    },
+    {
+      "title": "Soups (Mutton)",
+      "veg": false,
+      "items": [
+        {
+          "name": "Mutton Manchow Soup",
+          "price": 120
+        },
+        {
+          "name": "Mutton Clear Soup",
+          "price": 110
+        },
+        {
+          "name": "Mutton Hot & Sour Soup",
+          "price": 120
+        }
+      ]
+    },
+    {
+      "title": "Starters (Veg)",
+      "veg": true,
+      "items": [
+        {
+          "name": "Finger Chips",
+          "price": 90
+        },
+        {
+          "name": "Boiled Veg",
+          "price": 70
+        },
+        {
+          "name": "Veg Pakoda Mix",
+          "price": 90
+        },
+        {
+          "name": "Onion Pakoda",
+          "price": 90
+        },
+        {
+          "name": "Green Salad",
+          "price": 60
+        },
+        {
+          "name": "Masala Papad",
+          "price": 40
+        },
+        {
+          "name": "Fried Papad",
+          "price": 25
+        },
+        {
+          "name": "Roasted Papad",
+          "price": 20
+        },
+        {
+          "name": "Raja Special",
+          "price": 60
+        },
+        {
+          "name": "Paneer Chilly/Manchurian",
+          "price": 180
+        },
+        {
+          "name": "Paneer Crispy",
+          "price": 200
+        },
+        {
+          "name": "Paneer Ghee Roast",
+          "price": 220
+        },
+        {
+          "name": "Paneer Uruval",
+          "price": 200
+        },
+        {
+          "name": "Paneer Pepper",
+          "price": 200
+        },
+        {
+          "name": "Paneer Pakoda",
+          "price": 150
+        },
+        {
+          "name": "Paneer Burji",
+          "price": 180
+        },
+        {
+          "name": "Green Peas Masala Fry",
+          "price": 90,
+          "notes": "With egg option available"
+        },
+        {
+          "name": "Green Peas Masala Fry (With Egg)",
+          "price": 120
+        },
+        {
+          "name": "Baby Corn Chilly/Manchurian",
+          "price": 140
+        },
+        {
+          "name": "Baby Corn Ghee Roast",
+          "price": 180
+        },
+        {
+          "name": "Baby Corn Pepper",
+          "price": 180
+        },
+        {
+          "name": "Mushroom Chilly/Manchurian",
+          "price": 170
+        },
+        {
+          "name": "Mushroom 65",
+          "price": 190
+        },
+        {
+          "name": "Mushroom Ghee Roast",
+          "price": 200
+        },
+        {
+          "name": "Mushroom Pepper",
+          "price": 180
+        },
+        {
+          "name": "Baby Corn-Mushroom-Paneer Mix",
+          "price": 230
+        },
+        {
+          "name": "Gobi Chilly/Manchurian",
+          "price": 120
+        },
+        {
+          "name": "Gobi Pepper",
+          "price": 120
+        },
+        {
+          "name": "Veg Manchurian",
+          "price": 120
+        }
+      ]
+    },
+    {
+      "title": "Starters (Chicken)",
+      "veg": false,
+      "items": [
+        {
+          "name": "Chicken Chilly/Manchurian",
+          "price": 170
+        },
+        {
+          "name": "Chicken Crispy",
+          "price": 200
+        },
+        {
+          "name": "Chicken Pepper Dry/ Pepper Chilly",
+          "price": 200
+        },
+        {
+          "name": "Chicken Uruval",
+          "price": 200
+        },
+        {
+          "name": "Chicken 65",
+          "price": 200
+        },
+        {
+          "name": "Chicken Ghee Roast",
+          "price": 230
+        },
+        {
+          "name": "Chicken Garlic",
+          "price": 200
+        },
+        {
+          "name": "Chicken Ginger",
+          "price": 180
+        },
+        {
+          "name": "Chicken Lollipop (8pc)",
+          "price": 170,
+          "variants": {
+            "8pc": 170,
+            "gravy": 200
+          }
+        },
+        {
+          "name": "Chicken Andra Chilly",
+          "price": 200
+        },
+        {
+          "name": "Chicken Kabab (8pc/4pc)",
+          "price": null,
+          "variants": {
+            "8pc": 240,
+            "4pc": 120
+          }
+        },
+        {
+          "name": "Chicken Sukka",
+          "price": null,
+          "variants": {
+            "full": 160,
+            "half": 90
+          }
+        },
+        {
+          "name": "Chicken Kadipatha",
+          "price": 220
+        },
+        {
+          "name": "Chicken Pulimunchi",
+          "price": null,
+          "variants": {
+            "full": 180,
+            "half": 90
+          }
+        },
+        {
+          "name": "Dragon Chicken (8pc)",
+          "price": 220
+        },
+        {
+          "name": "Chicken Tikka Chilly",
+          "price": 250
+        },
+        {
+          "name": "Chicken Tawa",
+          "price": 230
+        },
+        {
+          "name": "Uppu Kori",
+          "price": 150
+        },
+        {
+          "name": "Chicken Kheema Vada",
+          "price": 200
+        },
+        {
+          "name": "KFC Chicken",
+          "price": 250
+        },
+        {
+          "name": "Chicken Kasthururi",
+          "price": 240
+        },
+        {
+          "name": "Relish Special Chicken",
+          "price": 400
+        }
+      ]
+    },
+    {
+      "title": "Starters (Mutton)",
+      "veg": false,
+      "items": [
+        {
+          "name": "Mutton Chilly",
+          "price": 280
+        },
+        {
+          "name": "Mutton Pepper",
+          "price": 280
+        },
+        {
+          "name": "Mutton Ghee Roast",
+          "price": 330
+        },
+        {
+          "name": "Mutton Uruval",
+          "price": 320
+        },
+        {
+          "name": "Mutton 65",
+          "price": 280
+        },
+        {
+          "name": "Mutton Sukka",
+          "price": null,
+          "variants": {
+            "full": 280,
+            "half": 150
+          }
+        },
+        {
+          "name": "Mutton Pulimunchi",
+          "price": null,
+          "variants": {
+            "full": 280,
+            "half": 150
+          }
+        },
+        {
+          "name": "Mutton Andra Chilly",
+          "price": 300
+        },
+        {
+          "name": "Mutton Kadipatha",
+          "price": 320
+        },
+        {
+          "name": "Relish Special Mutton",
+          "price": 700
+        }
+      ]
+    },
+    {
+      "title": "Starters (Egg)",
+      "veg": false,
+      "items": [
+        {
+          "name": "Boil Egg (2pc)",
+          "price": 30
+        },
+        {
+          "name": "Egg Half Fry/Omelet",
+          "price": 40
+        },
+        {
+          "name": "Egg Burji",
+          "price": 50
+        },
+        {
+          "name": "Boil Egg Burji",
+          "price": 60
+        },
+        {
+          "name": "Egg Chilly/Gravy",
+          "price": null,
+          "variants": {
+            "chilly": 100,
+            "gravy": 120
+          }
+        },
+        {
+          "name": "Egg Ghee Roast",
+          "price": 150
+        },
+        {
+          "name": "Egg Roast",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "title": "Rice & Biryani (Veg)",
+      "veg": true,
+      "items": [
+        {
+          "name": "Curd Rice",
+          "price": 80
+        },
+        {
+          "name": "Steam Rice",
+          "price": 70
+        },
+        {
+          "name": "Jeera Rice",
+          "price": 80
+        },
+        {
+          "name": "Ghee Rice",
+          "price": 100
+        },
+        {
+          "name": "Veg Pulav/Biryani",
+          "price": 120
+        },
+        {
+          "name": "Dal Kichadi",
+          "price": 100
+        },
+        {
+          "name": "Paneer Biryani",
+          "price": 150
+        },
+        {
+          "name": "Mushroom Biryani",
+          "price": 150
+        },
+        {
+          "name": "Boil Rice",
+          "price": null,
+          "variants": {
+            "full": 30,
+            "half": 20
+          }
+        },
+        {
+          "name": "White Rice",
+          "price": null,
+          "variants": {
+            "full": 30,
+            "half": 20
+          }
+        }
+      ]
+    },
+    {
+      "title": "Rice & Biryani (Non-Veg)",
+      "veg": false,
+      "items": [
+        {
+          "name": "Chicken Tikka Biryani",
+          "price": 220
+        },
+        {
+          "name": "Chicken Biryani",
+          "price": null,
+          "variants": {
+            "full": 150,
+            "half": 90
+          }
+        },
+        {
+          "name": "Mutton Biryani",
+          "price": null,
+          "variants": {
+            "full": 280,
+            "half": 150
+          }
+        },
+        {
+          "name": "Egg Biryani",
+          "price": 120
+        },
+        {
+          "name": "Relish Special Biryani",
+          "price": 220
+        }
+      ]
+    },
+    {
+      "title": "Chinese (Veg)",
+      "veg": true,
+      "items": [
+        {
+          "name": "Veg Fried Rice",
+          "price": 120
+        },
+        {
+          "name": "Schezwan Fried Rice",
+          "price": 130
+        },
+        {
+          "name": "Mushroom Fried Rice",
+          "price": 150
+        },
+        {
+          "name": "Paneer Fried Rice",
+          "price": 150
+        },
+        {
+          "name": "Veg Noodles",
+          "price": 120
+        },
+        {
+          "name": "Schezwan Noodles",
+          "price": 130
+        },
+        {
+          "name": "Triple Rice",
+          "price": 170
+        }
+      ]
+    },
+    {
+      "title": "Chinese (Non-Veg)",
+      "veg": false,
+      "items": [
+        {
+          "name": "Mix Fried Rice",
+          "price": 180
+        },
+        {
+          "name": "Chicken Fried Rice",
+          "price": 130
+        },
+        {
+          "name": "Chicken Schezwan Fried Rice/Noodles",
+          "price": 150
+        },
+        {
+          "name": "Chicken Triple Rice",
+          "price": 200
+        },
+        {
+          "name": "Chicken Noodles",
+          "price": 130
+        },
+        {
+          "name": "Mutton Fried Rice",
+          "price": 200
+        },
+        {
+          "name": "Egg Fried Rice",
+          "price": 100
+        },
+        {
+          "name": "Chicken Combination Rice",
+          "price": 150
+        }
+      ]
+    },
+    {
+      "title": "Indian Mains (Veg)",
+      "veg": true,
+      "items": [
+        {
+          "name": "Dal Fry",
+          "price": 100
+        },
+        {
+          "name": "Dal Tadka",
+          "price": 120
+        },
+        {
+          "name": "Paneer Tikka Masala",
+          "price": 180
+        },
+        {
+          "name": "Paneer Butter Masala",
+          "price": 170
+        },
+        {
+          "name": "Paneer Handi/Kadai",
+          "price": 200
+        },
+        {
+          "name": "Paneer Palak",
+          "price": 170
+        },
+        {
+          "name": "Veg Kadai/Handi",
+          "price": 160
+        },
+        {
+          "name": "Veg Kolhapuri",
+          "price": 140
+        },
+        {
+          "name": "Veg Hyderabadi",
+          "price": 150
+        },
+        {
+          "name": "Kaju Masala",
+          "price": 180
+        },
+        {
+          "name": "Mushroom Masala",
+          "price": 170
+        },
+        {
+          "name": "Mushroom Handi",
+          "price": 190
+        },
+        {
+          "name": "Baby Corn Masala",
+          "price": 150
+        },
+        {
+          "name": "Baby Corn Handi",
+          "price": 170
+        },
+        {
+          "name": "Veg Hyderabadi (Duplicate?)",
+          "price": 180
+        },
+        {
+          "name": "Veg Tawa",
+          "price": 200
+        },
+        {
+          "name": "Veg Patiala",
+          "price": 180
+        }
+      ]
+    },
+    {
+      "title": "Indian Mains (Non-Veg)",
+      "veg": false,
+      "items": [
+        {
+          "name": "Chicken Tikka Masala",
+          "price": 220
+        },
+        {
+          "name": "Butter Chicken",
+          "price": null,
+          "variants": {
+            "full": 280,
+            "half": 160
+          }
+        },
+        {
+          "name": "Chicken Handi",
+          "price": null,
+          "variants": {
+            "full": 280,
+            "half": 180
+          }
+        },
+        {
+          "name": "Chicken Kolhapuri",
+          "price": 180
+        },
+        {
+          "name": "Chicken Kadai Plate",
+          "price": 180
+        },
+        {
+          "name": "Chicken Masala",
+          "price": 150
+        },
+        {
+          "name": "Chicken Tawa Masala",
+          "price": 220
+        },
+        {
+          "name": "Chicken Moglai",
+          "price": 180
+        },
+        {
+          "name": "Kundapur Chicken",
+          "price": 180
+        },
+        {
+          "name": "Mutton Handi",
+          "price": null,
+          "variants": {
+            "full": 400,
+            "half": 220
+          }
+        },
+        {
+          "name": "Mutton Masala/Fry",
+          "price": 250
+        },
+        {
+          "name": "Egg Masala/Fry",
+          "price": 120
+        },
+        {
+          "name": "Egg Kolhapuri",
+          "price": 140
+        },
+        {
+          "name": "Chicken Patiala",
+          "price": 200
+        },
+        {
+          "name": "Chicken Maharaja",
+          "price": null,
+          "variants": {
+            "full": 300,
+            "half": 150
+          }
+        }
+      ]
+    },
+    {
+      "title": "Tandoori Breads",
+      "veg": true,
+      "items": [
+        {
+          "name": "Roti",
+          "price": 20
+        },
+        {
+          "name": "Butter Roti",
+          "price": 25
+        },
+        {
+          "name": "Naan",
+          "price": 30
+        },
+        {
+          "name": "Butter Naan",
+          "price": 35
+        },
+        {
+          "name": "Kulcha",
+          "price": 30
+        },
+        {
+          "name": "Butter Kulcha",
+          "price": 35
+        },
+        {
+          "name": "Parota",
+          "price": 25
+        },
+        {
+          "name": "Butter Parota",
+          "price": 35
+        },
+        {
+          "name": "Butter Garlic Naan",
+          "price": 80
+        },
+        {
+          "name": "Parota/Chapathi",
+          "price": null,
+          "variants": {
+            "parota": 20,
+            "chapathi": 15
+          }
+        }
+      ]
+    },
+    {
+      "title": "Veg Tandoori",
+      "veg": true,
+      "items": [
+        {
+          "name": "Paneer/Mushroom Tikka",
+          "price": 220
+        },
+        {
+          "name": "Tandoori Gobi",
+          "price": 180
+        },
+        {
+          "name": "Tandoori Babycorn",
+          "price": 170
+        },
+        {
+          "name": "Tandoori Veg Platter",
+          "price": 700
+        }
+      ]
+    },
+    {
+      "title": "Tandoori & Kababs (Chicken)",
+      "veg": false,
+      "items": [
+        {
+          "name": "Achari Chicken Tikka",
+          "price": 250
+        },
+        {
+          "name": "Tandoori Chicken",
+          "price": null,
+          "variants": {
+            "full": 380,
+            "half": 200
+          }
+        },
+        {
+          "name": "Chicken Tikka (per pc)",
+          "price": 60
+        },
+        {
+          "name": "Tandoori Kabab (8pc/4pc)",
+          "price": null,
+          "variants": {
+            "8pc": 220,
+            "4pc": 140
+          }
+        },
+        {
+          "name": "Reshmi Kabab",
+          "price": 260
+        },
+        {
+          "name": "Chicken Tangdi Kabab (2pc)",
+          "price": 160
+        },
+        {
+          "name": "Hariyali Chicken Kabab",
+          "price": 250
+        },
+        {
+          "name": "Chicken Kalmi Kabab",
+          "price": 280
+        },
+        {
+          "name": "Chicken Rozali Kabab",
+          "price": 350
+        },
+        {
+          "name": "Chicken Kalimiri Tikka",
+          "price": 270
+        },
+        {
+          "name": "Chicken Jeera Mirch Kabab",
+          "price": 250
+        },
+        {
+          "name": "Banjara Kabab",
+          "price": 250
+        },
+        {
+          "name": "Thiranga Kabab",
+          "price": 280
+        },
+        {
+          "name": "Tandoori Platter",
+          "price": 1200
+        },
+        {
+          "name": "Tandoori Lolipop",
+          "price": 230
+        },
+        {
+          "name": "Chicken Seek Kabab",
+          "price": 250
+        }
+      ]
+    },
+    {
+      "title": "Seafood (Seasonal Rate)",
+      "veg": false,
+      "items": [
+        {
+          "name": "Bangude",
+          "price": null,
+          "seasonalRate": true
+        },
+        {
+          "name": "Boothai",
+          "price": null,
+          "seasonalRate": true
+        },
+        {
+          "name": "Muru",
+          "price": null,
+          "seasonalRate": true
+        },
+        {
+          "name": "Koddai",
+          "price": null,
+          "seasonalRate": true
+        },
+        {
+          "name": "Disco",
+          "price": null,
+          "seasonalRate": true
+        },
+        {
+          "name": "Anjal",
+          "price": null,
+          "seasonalRate": true
+        },
+        {
+          "name": "Pomfret",
+          "price": null,
+          "seasonalRate": true
+        },
+        {
+          "name": "Marwai",
+          "price": null,
+          "seasonalRate": true
+        },
+        {
+          "name": "Bondas",
+          "price": null,
+          "seasonalRate": true
+        },
+        {
+          "name": "Nang",
+          "price": null,
+          "seasonalRate": true
+        },
+        {
+          "name": "Ade",
+          "price": null,
+          "seasonalRate": true
+        },
+        {
+          "name": "Crab",
+          "price": null,
+          "seasonalRate": true
+        },
+        {
+          "name": "Prawns",
+          "price": null,
+          "seasonalRate": true
+        }
+      ],
+      "notes": "TAWA, RAVA, TANDOORI, MASALA FRY available"
+    },
+    {
+      "title": "Kori Roti",
+      "veg": false,
+      "items": [
+        {
+          "name": "Kori Roti",
+          "price": 100
+        }
+      ]
+    },
+    {
+      "title": "Service Note",
+      "veg": true,
+      "items": [
+        {
+          "name": "Every order will be taken in 20 minutes",
+          "price": null
+        }
+      ]
+    },
+    {
+      "title": "Drinks (Placeholder)",
+      "veg": true,
+      "items": [
+        {
+          "name": "To be added",
+          "price": null,
+          "notes": "Please provide drinks menu PDF or list to populate."
+        }
+      ]
+    },
+    {
+      "title": "Lodge (Rooms Placeholder)",
+      "veg": true,
+      "items": [
+        {
+          "name": "Standard Non-AC Room",
+          "price": null,
+          "notes": "Add actual tariff & amenities."
+        },
+        {
+          "name": "Deluxe AC Room",
+          "price": null,
+          "notes": "Add actual tariff & amenities."
+        }
+      ]
+    }
+  ]
+}
